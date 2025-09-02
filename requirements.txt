@@ -1,0 +1,12 @@
+# Runtime
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+seaborn>=0.13
+matplotlib>=3.8
+joblib>=1.4
+tensorflow>=2.16
+
+# Dev (optional)
+python-dotenv>=1.0
